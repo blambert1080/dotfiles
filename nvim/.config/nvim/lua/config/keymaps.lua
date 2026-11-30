@@ -59,7 +59,7 @@ keymap("n", "<S-q>", utils.close_buffer, opts)
 keymap("n", "<C-w>q", ":Bdelete!<CR>", { desc = "Close File" })
 
 -- Better paste
-keymap("v", "p", '"_dP', opts)
+keymap("x", "p", '"_dP', opts)
 
 -- Insert --
 -- Press dw fast to exit
@@ -67,8 +67,8 @@ keymap("i", "dw", "<ESC>", opts)
 
 -- Visual --
 -- Stay in indent mode
-keymap("v", "<", "<gv", opts)
-keymap("v", ">", ">gv", opts)
+keymap("x", "<", "<gv", opts)
+keymap("x", ">", ">gv", opts)
 
 -- Visual Block --
 -- Move Text Up and Down
