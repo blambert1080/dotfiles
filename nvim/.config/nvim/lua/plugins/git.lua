@@ -78,7 +78,7 @@ return {
           end, { desc = "Git: Previous Change" })
 
           -- Actions
-          -- map('n', '<leader>hs', gitsigns.stage_hunk)
+          map('n', '<leader>hs', gitsigns.stage_hunk)
           map('n', '<leader>hr', gitsigns.reset_hunk, { desc = "Git: Hunk Reset" })
 
           map('v', '<leader>hs', function()

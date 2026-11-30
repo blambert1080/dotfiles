@@ -112,5 +112,7 @@ keymap("n", "<leader>nt", ":tabnext<CR>", { desc = "Next Tab" })
 keymap("n", "<leader>pt", ":tabprevious<CR>", { desc = "Previous Tab" })
 keymap("n", "<leader>qt", ":tabclose<CR>", { desc = "Close Tab" })
 
--- Word Wrap
+-- Markview
 keymap("n", "<leader>ww", ":set wrap!<CR>", { desc = "Toggle Word Wrap" })
+keymap("n", "<leader>mt", ":Markview toggle<CR>", { desc = "Toggle Markview for buffer" })
+keymap("n", "<leader>ms", ":Markview splitToggle<CR>", { desc = "Toggle Markview splitview" })

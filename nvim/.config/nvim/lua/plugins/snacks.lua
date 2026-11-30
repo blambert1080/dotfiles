@@ -69,6 +69,9 @@ VIM
     explorer = {},
     image = {},
     scratch = {},
+    zen = {
+      -- Distraction-free window; defaults center it and dim out-of-scope code.
+    },
     picker = {
       sources = {
         explorer = {},
@@ -156,5 +159,8 @@ VIM
     { "gao", function() Snacks.picker.lsp_outgoing_calls() end, desc = "C[a]lls Outgoing" },
     { "<leader>ss", function() Snacks.picker.lsp_symbols() end, desc = "LSP Symbols" },
     { "<leader>sS", function() Snacks.picker.lsp_workspace_symbols() end, desc = "LSP Workspace Symbols" },
+    -- Zen
+    { "<leader>z", function() Snacks.zen.zen() end, desc = "Zen Mode" },
+    { "<leader>Z", function() Snacks.zen.zoom() end, desc = "Zoom Mode" },
   }
 }

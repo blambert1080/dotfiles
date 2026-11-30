@@ -26,7 +26,7 @@ name = "terminal"
 auto_switch = false
 
 [theme.custom]
-selection_bg = "black"
+selection_bg = "#29292a"
 
 [ui.toast]
 delivery = "herdr"
