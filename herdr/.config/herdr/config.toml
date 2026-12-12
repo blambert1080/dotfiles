@@ -22,9 +22,9 @@ window_title = "{hostname}: {workspace}"
 
 tab_bar_right = [
   { type = "command", command = "~/.config/herdr/status.sh", interval_seconds = 5, timeout_seconds = 3 },
-  { type = "datetime", format = " %m-%d  %H:%M  "},
+  { type = "datetime", format = " %m-%d  %H:%M • "},
 ]
-tab_bar_right_separator = "  "
+tab_bar_right_separator = " • "
 
 # navigate_pane_up = "up"
 # navigate_pane_down = "down"
@@ -32,7 +32,7 @@ tab_bar_right_separator = "  "
 # navigate_workspace_down = "shift+down"
 
 [theme]
-name = "terminal"
+name = "vesper"
 auto_switch = false
 
 [theme.custom]
