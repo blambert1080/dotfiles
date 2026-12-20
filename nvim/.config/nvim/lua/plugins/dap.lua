@@ -21,7 +21,7 @@ return {
     },
     config = function()
       local dap = require('dap')
-      local dapui = require('dap-ui')
+      local dapui = require('dapui')
 
       dapui.setup()
       require('dap-go').setup()
