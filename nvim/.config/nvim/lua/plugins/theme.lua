@@ -39,6 +39,8 @@ return {
           style = "classic",
         },
       })
+      vim.o.background = "dark"
+
       require("nordic").load()
 
       vim.api.nvim_set_hl(0, "TabLine", {
@@ -53,7 +55,22 @@ return {
       vim.api.nvim_set_hl(0, "TabLineSel", {
         bg = "NONE",
       })
+
+      -- Toggle to a bright Nord-based light theme for working in sunlight
+      vim.keymap.set("n", "<leader>ub", function()
+        if vim.g.colors_name == "onenord" then
+          vim.cmd("colorscheme nordic")
+        else
+          vim.o.background = "light"
+          -- Solid background so the dark terminal doesn't show through
+          require("onenord").setup({ theme = "light" })
+        end
+      end, { desc = "Toggle Light/Dark Theme" })
     end,
+  },
+  {
+    "rmehri01/onenord.nvim",
+    lazy = true,
   },
   {
     "wtfox/luna.nvim",

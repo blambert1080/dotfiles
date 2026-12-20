@@ -73,8 +73,11 @@ VIM
       -- Distraction-free window; defaults center it and dim out-of-scope code.
     },
     picker = {
+      hidden = true,
       sources = {
-        explorer = {},
+        explorer = {
+          hidden = true,
+        },
       }
     },
   },
@@ -92,6 +95,22 @@ VIM
         require('config.utils').select_scratch()
       end,
       desc = "Select Scratch Buffer"
+    },
+    {
+      "<leader>rg",
+      function()
+        if vim.bo.filetype ~= "go" then
+          vim.notify("Open a Go scratch buffer first", vim.log.levels.WARN)
+          return
+        end
+        vim.cmd.write()
+        Snacks.terminal.open({ "go", "run", vim.api.nvim_buf_get_name(0) }, {
+          cwd = vim.fn.getcwd(),
+          interactive = false,
+          win = { position = "float" },
+        })
+      end,
+      desc = "Run Go in floating terminal",
     },
 
     -- Top Pickers & Explorer
