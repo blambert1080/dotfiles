@@ -18,3 +18,4 @@ opencode/.config/opencode/herdr-tui-session.js
 opencode/.config/opencode/herdr-opencode/
 opencode/.config/opencode/plugins/herdr-agent-state.js
 opencode/.config/opencode/package.json
+herdr/.config/herdr/session-snapshots/
