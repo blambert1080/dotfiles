@@ -3,6 +3,7 @@ local keymap = vim.keymap.set
 -- Silent keymap option
 local opts = { silent = true }
 local utils = require("config.utils")
+local pdf = require("config.pdf")
 
 --Remap space as leader key
 keymap("", "<Space>", "<Nop>", opts)
@@ -76,7 +77,11 @@ keymap("x", "L", ":move '<-2<CR>gv-gv", opts)
 keymap("x", "R", ":move '>+1<CR>gv-gv", opts)
 
 -- Plugins --
-keymap("n", "<leader>p", ":Lazy<CR>")
+keymap("n", "<leader>p", ":Lazy<CR>", { desc = "Lazy" })
+
+-- PDF pages (snacks image viewer)
+keymap("n", "<leader>pn", pdf.next, { silent = true, desc = "Next PDF page" })
+keymap("n", "<leader>pb", pdf.prev, { silent = true, desc = "Previous PDF page" })
 
 keymap("n", "<leader>Ft", ":lua require'telescope'.extensions.live_grep_args.live_grep_args()<CR>", opts)
 keymap("n", "<leader>ft", ":Telescope current_buffer_fuzzy_find<CR>", opts)
