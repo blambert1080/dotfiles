@@ -28,7 +28,7 @@ return {
 
       dap.listeners.after.event_initialized['dapui_config'] = function() dapui.open() end
 
-      vim.fn.sign_define('DapBreakpoint', { text = '', texthl = 'DiagnosticError' })
+      vim.fn.sign_define('DapBreakpoint', { text = '', texthl = 'DiagnosticError' })
 
       vim.api.nvim_set_hl(0, 'DapStoppedLine', { bg = '#7a4000', bold = true })
       vim.fn.sign_define('DapStopped', {
